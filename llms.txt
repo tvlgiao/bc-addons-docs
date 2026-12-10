@@ -1,0 +1,82 @@
+# PapaThemes BigCommerce Add-ons Documentation
+
+> Installation and usage guides for PapaThemes add-ons and extensions for BigCommerce themes.
+
+Official documentation by PapaThemes. Product page: https://papathemes.com/
+
+## Documentation
+
+- [Documentation](https://bc-addons-docs.papathemes.com/)
+- [Add to Cart Child Products from Product Pick List](https://bc-addons-docs.papathemes.com/add-child-products-picklist.html): Improve your customers' shopping experience with our new Add-to-Cart Child Products from Picklist Extension. This extension is designed to allow customers to add child products directly to their cart 
+- [Automatically Add Product to Cart Based on Customer Group](https://bc-addons-docs.papathemes.com/add-product-to-cart-automatically-based-on-customer-group.html): This extension allows to add certain product to cart automatically when customer log in to a specific customer group.
+- [Automatically Add Additional Product To Cart](https://bc-addons-docs.papathemes.com/add-product-to-cart-automatically.html): This addon allows to add an additional product to cart when a product is added to cart with a specific product option is selected. The additional product cannot be removed when the main product still 
+- [Apparel Product Options](https://bc-addons-docs.papathemes.com/apparel-product-options.html): Demo: https://totalapparel.com/mens-zone-performance-polo/
+- [Add Back to Category button on the cart page](https://bc-addons-docs.papathemes.com/back-to-category.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Better Product Reorder](https://bc-addons-docs.papathemes.com/better-reorder.html)
+- [Display Brand Logo on PDP](https://bc-addons-docs.papathemes.com/brand-logo-on-pdp.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Bulk Pricing Option](https://bc-addons-docs.papathemes.com/bulk-pricing-option.html): Git: https://github.com/tvlgiao/bc-bigcommerce-api-app/microapps/bulk-pricing-option
+- [Bulk Pricing Variants](https://bc-addons-docs.papathemes.com/bulk-pricing-variants.html): Git: https://github.com/tvlgiao/bc-bigcommerce-api-app/microapps/bulk-pricing-variants
+- [Bundle Product Tabs on a Product Detail Page](https://bc-addons-docs.papathemes.com/bundle-product-tabs.html): To display associated products or products by category on a Product Detail Page (PDP), follow the instructions below:
+- [Display Product Weight on Cart Page](https://bc-addons-docs.papathemes.com/cart-weight.html)
+- [Minimum Order Amount & Minimum Category Quantity](https://bc-addons-docs.papathemes.com/category-minimum-quantity.html): Navigate to Storefront > Script Manager, click Create a Script, and choose:
+- [Checkout File Upload](https://bc-addons-docs.papathemes.com/checkout-file-upload.html): This extension will add File Upload field on the checkout page.
+- [Checkout Shipping & Payment Method Customizations](https://bc-addons-docs.papathemes.com/checkout-shipping-and-payment-method-customizations.html): This extension allows you to customize the shipping & payment methods displayed on the checkout page:
+- [Add Signature on Delivery on Checkout Page](https://bc-addons-docs.papathemes.com/checkout-signature-delivery.html): Automatically add Signature on Delivery custom product to cart if Require signature on delivery checkbox is selected or the total order amount exceeds a specified threshold.
+- [Display Color Swatches on Product Items](https://bc-addons-docs.papathemes.com/color-swatches.html): This product color swatches add-on allows to display color swatches or product image swatches on product card items on Homepage, category pages, brands pages or any pages where product cards appear. I
+- [Conditional Product Options](https://bc-addons-docs.papathemes.com/conditional-product-options.html): Merchant add all product options as usual in the BC admin panel. Our extension uses javascript to show/hide dependent options. For example this T-Shirt has options:
+- [Add Shipping Option Your Customer's Shipping Account](https://bc-addons-docs.papathemes.com/customer-account-shipping-option.html): Add a shipping option with your customer's shipping account on the checkout page.
+- [Delete Cart](https://bc-addons-docs.papathemes.com/delete-cart.html): This extension allows to remove all items in your store with just one click. It displays a Remove all items button on your shopping cart page. It's also position to display the button on any pages or 
+- [Disallow Different Billing Address](https://bc-addons-docs.papathemes.com/disallow-different-billing-address.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Display SKU, Stock & Price on Product Variant Options](https://bc-addons-docs.papathemes.com/display-sku-stock-price-variant-options.html): This feature displays SKU, Stock, and Price for each variant option value on the product page. Data is fetched from BigCommerce GraphQL API and displayed in real-time when users select options.
+- [Add File Upload Field on Registration Page](https://bc-addons-docs.papathemes.com/file-upload.html)
+- [Fractional Quantity & Unit Labels](https://bc-addons-docs.papathemes.com/fractional-quantity-purchase.html): The Fractional Quantity & Unit Labels extension enables the display and adjustment of product quantities in fractional increments, such as 0.5, 1, 1.5, 2, 2.5, and so on. Additionally, it allows for c
+- [Display Free Shipping Badges](https://bc-addons-docs.papathemes.com/free-shipping-badges.html): Create a script in Storefront > Script Manager:
+- [Frequently Bought Together](https://bc-addons-docs.papathemes.com/frequently-bought-together.html): Extract THEME_MOD.zip and copy all files in templates/components/papathemes/also-bought/ to your theme with the corresponding path templates/components/papathemes/also-bought/.
+- [Hide Product Option Values based on Customer Groups](https://bc-addons-docs.papathemes.com/hide-option-values-based-on-customer-groups.html): This script allows you to hide product options or option values based on customer groups.
+- [Hide product prices based on specific brands](https://bc-addons-docs.papathemes.com/hide-price-by-brand.html): This extension allows to hide product prices, add to cart and checkout buttons based on specific brands. Editing theme files is required.
+- [Hide Price for Non-Logged In Customers](https://bc-addons-docs.papathemes.com/hide-price.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [HTML5 Video Image Gallery](https://bc-addons-docs.papathemes.com/html5-video-image-gallery.html): Edit your product, add one or more custom field as below screenshot:
+- [IGAT Variants Table](https://bc-addons-docs.papathemes.com/igat-variants-table.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Infinite Products Scrolling](https://bc-addons-docs.papathemes.com/infinite-products-scrolling.html): <script src="https://d3r059eq9mm6jz.cloudfront.net/microapps/infinite-products-scrolling/index.yourdomain.com.js"></script>
+
+Replace yourdomain.com with your store's domain name.
+- [Limit Countries / States](https://bc-addons-docs.papathemes.com/limit-countries.html): Insert the script below to Advanced Settings > Web Analytics:
+- [Limit Shipping Options](https://bc-addons-docs.papathemes.com/limit-shipping-options.html)
+- [Multi Storefronts Universal Login Automatically](https://bc-addons-docs.papathemes.com/msf-universal-login.html): This addon allows customers log in to one store, will also log in to all other multi-stores using the same account. The Multi-Storefronts feature is available only to Enterprise accounts.
+- [Multi Storefronts Global Login](https://bc-addons-docs.papathemes.com/multi-storefronts-global-login.html): This extension enables customers to register with one store, can login to all of your storefronts that are associated with the same account. The Multi-Storefronts feature is available only to Enterpri
+- [Mutiple Category Dependent Dropdowns](https://bc-addons-docs.papathemes.com/multiple-category-dependent-dropdowns.html): This feature helps customers find products more easily by displaying interconnected category dropdown menus.
+- [Mutiple Quantity Product Options](https://bc-addons-docs.papathemes.com/multiple-quantity-product-options.html): This extension will replace BigCommerce's default product options or products pick list to a child products list with ability to select quantity and add products to cart at the same time. Similar the 
+- [Order Multiple SKUs](https://bc-addons-docs.papathemes.com/order-multiple-skus.html): This extension allows to order multiple products by inputing product SKUs. Supports uploading CSV file for batch adding to cart.
+- [Papersushishop Expected Shipping Date](https://bc-addons-docs.papathemes.com/papersushishop-expected-shipping-date.html): This extension enables administrators to specify the expected shipping date for any order.
+- [Pay by PO](https://bc-addons-docs.papathemes.com/pay-by-po.html): Note: moved https://github.com/tvlgiao/bc-paybypo-dev to bigcommerce-api-app/microapps/paybypo
+- [PC Builder Product Bundles](https://bc-addons-docs.papathemes.com/pc-builder-product-bundles.html): Git: https://github.com/tvlgiao/bc-bigcommerce-api-app/microapps/pc-builder-product-bundles
+- [Custom Popups](https://bc-addons-docs.papathemes.com/popups.html): This extension allows to display your custom popups on any page. Popup content and configuration can be edited in Marketing > Banners.
+- [Pre-Select Product Options Sharing Link](https://bc-addons-docs.papathemes.com/preselect-product-option-link.html): Demo: https://theme-demo-01.mybigcommerce.com/dining-table-set-folding-dining-room-table-set/
+- [Prevent Purchase Low Stock Products](https://bc-addons-docs.papathemes.com/prevent-purchase-low-stock.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Product Bundles](https://bc-addons-docs.papathemes.com/product-bundles.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Product Card Badges](https://bc-addons-docs.papathemes.com/product-card-badges.html): Display Sale badge, Out of Stock badge and custom badges taken from product custom fields (__badge) on every product cards created by BigCommerce widgets and Klevu Search app.
+- [Display Brand Logo on Product Cards](https://bc-addons-docs.papathemes.com/product-card-brand-logo.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Product Card Lowest Price](https://bc-addons-docs.papathemes.com/product-card-lowest-price.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Display Product Stock on Product Card](https://bc-addons-docs.papathemes.com/product-card-stock.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Product Card Unit Price](https://bc-addons-docs.papathemes.com/product-card-unit-price.html): Demo: https://easybuyingredients.com/shop-all/
+- [Product Designer](https://bc-addons-docs.papathemes.com/product-designer.html): Git: https://github.com/tvlgiao/bc-bigcommerce-api-app/microapps/product-designer
+- [Tooltips for Product Options](https://bc-addons-docs.papathemes.com/product-option-tooltip.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Product Pick List Dropdown and Price](https://bc-addons-docs.papathemes.com/product-pick-list-dropdown-and-price.html): This extension provides you with the ability to showcase pricing for each product picklist item, offering a clear and detailed perspective for your customers. Additionally, it allows you to convert th
+- [Product Pick List Price](https://bc-addons-docs.papathemes.com/product-pick-list-price.html): This addon shows price, SKU, stock number and stock message on every product pick list item on product details page.
+- [Product Review Images](https://bc-addons-docs.papathemes.com/product-review-images.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Quantity In Cart](https://bc-addons-docs.papathemes.com/quantity-in-cart.html)
+- [Restrict Shipping Countries on Specific Products](https://bc-addons-docs.papathemes.com/restrict-shipping-countries-on-specific-products.html): This extension allows to restrict shipping countries on specific products. It also displays the shipping countries info on the product details page. It stops customer complete the checkout payment ste
+- [Rolls Calculator](https://bc-addons-docs.papathemes.com/rolls-calculator.html)
+- [Sell By Pack](https://bc-addons-docs.papathemes.com/sell-by-pack.html): Transform your BigCommerce store to sell products in bulk quantities with this powerful addon. Perfect for wholesale businesses, B2B stores, or any retailer offering products in predetermined pack siz
+- [Shipment Details](https://bc-addons-docs.papathemes.com/shipment-details.html): This app allows to display detailed shipments include shipped products, billing address, shipping address and tracking details on customer's order page.
+- [Shipping Countdown](https://bc-addons-docs.papathemes.com/shipping-countdown.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Shipping Estimator on Product Page](https://bc-addons-docs.papathemes.com/shipping-estimator.html): The Shipping Estimator add-on allows customers to calculate shipping costs directly on product pages before adding items to their cart. This enhances the shopping experience by providing transparent s
+- [Select product variants by SKU](https://bc-addons-docs.papathemes.com/shop-by-child-sku.html): Source code: https://github.com/tvlgiao/bc-supermarket-dev/projects/1
+- [Stock Filter](https://bc-addons-docs.papathemes.com/stock-filter.html): Display In Stock / Out of Stock filter on category pages and search pages.
+- [Image Gallery for Product Options](https://bc-addons-docs.papathemes.com/variant-image-gallery.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Display product PriceList-based price vs. regular price](https://bc-addons-docs.papathemes.com/wholesale-discount-price.html)
+
+## Optional
+
+- [PapaThemes](https://papathemes.com/): BigCommerce and nopCommerce themes, apps and customization services
+- [Contact PapaThemes](https://papathemes.com/contact-us/)
