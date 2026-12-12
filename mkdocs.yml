@@ -1,4 +1,5 @@
 site_name: "Documentation"
+site_url: https://bc-addons-docs.papathemes.com/
 nav:
 - Home: index.md
 - Add Back to Category button on the cart page: back-to-category.md
@@ -65,7 +66,9 @@ nav:
 - Shipping Estimator on Product Page: shipping-estimator.md
 - Stock Filter: stock-filter.md
 - Tooltips for Product Options: product-option-tooltip.md
-theme: readthedocs
+theme:
+  name: readthedocs
+  custom_dir: overrides
 use_directory_urls: false
 
 extra_css:
